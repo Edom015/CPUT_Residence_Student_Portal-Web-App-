@@ -29,8 +29,9 @@ Python (Flask), PostgreSQL, HTML/CSS
 1. Create a PostgreSQL database called `residence_portal`
 2. Run `schema.sql` in pgAdmin or psql
 3. Copy `.env.example` to `.env` and fill in your database details
-4. Install the libraries: `pip install -r requirements.txt`
-5. Start the app: `python app.py`, then open http://127.0.0.1:5000
+4. Unzip static & templates folders, and open them.
+5. Install the libraries: `pip install -r requirements.txt`
+6. Start the app: `python app.py`, then open http://127.0.0.1:5000
 
 ## Demo account
 No accounts are included. Register one on the registration page with made-up details,
